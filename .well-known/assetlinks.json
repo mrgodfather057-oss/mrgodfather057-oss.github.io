@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.mrgodfather057_oss.twa",
+      "sha256_cert_fingerprints": [
+        "B1:74:18:00:A0:51:60:E8:27:BD:C4:59:50:5F:3C:4E:BD:F3:6A:DE:44:40:5A:EC:17:82:9D:2F:63:74:69:52"
+      ]
+    }
+  }
+]
